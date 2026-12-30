@@ -1,52 +1,66 @@
-# LumeDesk 光感工作台 · Win11 离线内测版下载与介绍
+# LumeDesk 光感工作台 · Win11 双版本官方下载中心
 
-> **搜索关键词**：LumeDesk · 光感工作台 · LumeDesk 内测版下载安装 · LumeDesk 光感工作台免费版 · Win11 离线修图软件
+> **访问可视化下载页**：`https://lumedesk-studio.github.io/LumeDesk/`  
+> **适用系统**：Windows 10 / Windows 11（64 位）· macOS 版本排期适配中
 
-**LumeDesk 光感工作台**是一款独立打磨的桌面端专业修图软件。嫌手机修图屏幕太小、传统专业软件又过于笨重，核心功能全部在你的电脑本地离线运行，零按张扣费、零隐私上传。
+**LumeDesk 光感工作台**是一款独立打磨的桌面端修图与商业出图工作台。当前提供两个独立标签版本，直链互不覆盖：
 
 ---
 
-## 下载 Win11 离线内测版（免费体验）
+## 一、双版本下载（固定标签直链）
 
-- **当前版本**：`v1.0-beta`（免安装单文件便携版，双击即用）
+### 1. PRO 正式激活版 · `pro-v1.0.0`（一机一码 · 完整商业版）
+- **文件名称**：`LumeDesk-PRO-Setup-1.0.0.exe`
+- **文件大小**：`116.60 MB`（`122,262,886` 字节）
+- **发布日期**：`2026-12-28`
+- **直链下载**：[LumeDesk-PRO-Setup-1.0.0.exe](https://github.com/lumedesk-studio/LumeDesk/releases/download/pro-v1.0.0/LumeDesk-PRO-Setup-1.0.0.exe)
+- **发布页**：[pro-v1.0.0 Release](https://github.com/lumedesk-studio/LumeDesk/releases/tag/pro-v1.0.0)
+- **SHA-256 校验码**：`C3135489258480EFC6A2B13AC11DE94A8E8E6B57D592BF4A024FC3B02DDB9B67`
+- **授权方式**：需使用激活码（格式 `LUME-XXXX-XXXX-XXXX`），支持换机解绑保留点数与有效期。
+
+### 2. 免费离线内测版 · `v1.0-beta`（免安装 · 免激活）
 - **文件名称**：`LumeDesk-Beta-Win64-Portable.exe`
 - **文件大小**：`86.69 MB`（`90,901,389` 字节）
 - **发布日期**：`2026-12-27`
-- **适用系统**：`Windows 10 / Windows 11`（64 位）
+- **直链下载**：[LumeDesk-Beta-Win64-Portable.exe](https://github.com/lumedesk-studio/LumeDesk/releases/download/v1.0-beta/LumeDesk-Beta-Win64-Portable.exe)
+- **发布页**：[v1.0-beta Release](https://github.com/lumedesk-studio/LumeDesk/releases/tag/v1.0-beta)
 - **SHA-256 校验码**：`D7BF75838C47F9C22FAE5E43B319587FC412CEA6BC8EDAC81B29CCDCF282F30D`
-
-> 请前往本仓库右侧 **[Releases](../../releases/latest)** 页面下载 `LumeDesk-Beta-Win64-Portable.exe`。  
-> 启用 GitHub Pages 后，也可通过可视化下载页直接访问：`https://lumedesk-studio.github.io/LumeDesk/`。
+- **授权方式**：免激活、单文件双击即用，核心能力 100% 本地离线运行。
 
 ---
 
-## 核心能力（本地离线可用）
+## 二、版本对比
 
-- **人像精修与智能美颜**：内置 478 点人脸网格定位，本地处理自然磨皮、肤色调整与细节保留。
-- **实拍感与专业调色**：实时分屏对比、直方图监视、多风格滤镜配方，支持自定义导入 3D `.cube` LUT。
-- **废片抢救与画质增强**：老照片修复、2 倍超清画质增强、智能背景模糊、天空区域独立调色。
-- **无痕消除与透视校正**：本地消除笔快速清理杂物瑕疵，建筑/风景梯形拉直。
-- **批量精修与配方同步**：调好一张图即可复制配方，一键同步应用到整组照片。
-- **拼图工坊与商业排版**：宫格拼图排版与独立可改字中文文字层。
-
----
-
-## 使用与校验说明
-
-1. 下载 `LumeDesk-Beta-Win64-Portable.exe` 到本地任意文件夹。
-2. （可选）在终端运行以下命令核对文件完整性：
-   ```powershell
-   certutil -hashfile LumeDesk-Beta-Win64-Portable.exe SHA256
-   ```
-3. 双击即可直接启动，无需安装，也不修改系统注册表。
-
-### 关于 Windows SmartScreen 蓝色提示
-当前为个人独立开发的免费内测版，尚未购买代码签名证书，首次启动时 Windows 可能会提示「Windows 已保护你的电脑」。确认 SHA-256 校验码一致后，点击 **「更多信息」→「仍要运行」** 即可正常打开。
+| 功能项 | 免费离线内测版 (`v1.0-beta`) | PRO 正式激活版 (`pro-v1.0.0`) |
+| --- | :---: | :---: |
+| 本地人像精修 / 专业调色 / `.cube` LUT | ✅ | ✅ |
+| 废片抢救 / 无痕消除 / 透视校正 | ✅ | ✅ |
+| 批量配方同步 / 宫格拼图文字排版 | ✅ | ✅ |
+| 免激活码直接体验 | ✅ | 需激活码 |
+| 景区联机快出 & 扫码防盗水印选片放行 | — | ✅ |
+| 28 套自由拖拽商业海报模板 | — | ✅ |
+| 物理光影场景融合 | — | ✅ |
+| 换机保留点数与有效期（`LDM-...` 免费解绑） | 不涉及 | ✅ |
 
 ---
 
-## 常见问题
+## 三、校验、SmartScreen 与激活说明
 
-- **需要联网或登录账号吗？** 不需要，核心修图与导出功能 100% 在本地离线运行。
-- **Mac 版什么时候出？** 架构本身跨平台，当前优先打磨 Windows 10/11 体验，macOS 版会在后续稳定后安排打包测试。
-- **如何反馈 Bug 或提需求？** 欢迎在本仓库提交 Issue，或在小红书搜索 **Lume Desk** 留言你的电脑系统与使用场景。
+### 1. SHA-256 校验命令（PowerShell / CMD）
+```powershell
+certutil -hashfile LumeDesk-Beta-Win64-Portable.exe SHA256
+certutil -hashfile LumeDesk-PRO-Setup-1.0.0.exe SHA256
+```
+
+### 2. Windows SmartScreen 蓝色提示
+两个版本均为个人独立开发的桌面软件、暂未购买代码签名证书，首次启动可能出现「Windows 已保护你的电脑」。核对 SHA-256 一致后，点击 **「更多信息」→「仍要运行」** 即可安心启动或安装。
+
+### 3. PRO 版激活与换机
+1. 安装后打开桌面「光感工作台 LumeDesk PRO」；
+2. 粘贴收到的激活码（格式 `LUME-XXXX-XXXX-XXXX`）→ 点击「立即激活并进入工作台」；
+3. 后续更换新电脑时，将界面显示的本机设备识别码（`LDM-...`）提交给小红书店铺客服或主页留言，即可免费解绑换机，原剩余点数与有效期全部自动保留。
+
+---
+
+## 四、反馈与支持
+欢迎在本仓库提交 Issue，或在小红书搜索 **Lume Desk** 通过店铺客服 / 最新笔记留言你的 Windows 版本与使用场景。

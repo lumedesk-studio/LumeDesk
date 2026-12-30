@@ -4,14 +4,14 @@
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>LumeDesk 光感工作台 · Win11 免费离线内测版下载</title>
-  <meta name="description" content="LumeDesk 光感工作台桌面端专业修图软件 Win11/Win10 64位免费离线内测版（v1.0-beta，95.35 MB 免安装双击即用）。PRO 商业版即将开放。" />
+  <meta name="description" content="LumeDesk 光感工作台桌面端专业修图软件 Win11/Win10 64位免费离线内测版（v1.0-beta，95.35 MB 免安装双击即用），PRO 商业版现已开放 ¥9.9 起。" />
   <meta name="keywords" content="LumeDesk,光感工作台,LumeDesk内测版下载安装,LumeDesk光感工作台免费版,Win11离线修图软件,桌面修图工作台" />
   <meta name="theme-color" content="#0E0E11" />
 
   <!-- Open Graph -->
   <meta property="og:type" content="website" />
-  <meta property="og:title" content="LumeDesk 光感工作台 · Win11 免费离线内测版下载" />
-  <meta property="og:description" content="为电脑而生的本地离线修图工作台。免费离线内测版 v1.0-beta 现已开放，免安装免激活双击即用；PRO 商业版即将开放。" />
+  <meta property="og:title" content="LumeDesk 光感工作台 · Win11 免费离线内测版下载 &amp; PRO 商业版" />
+  <meta property="og:description" content="为电脑而生的本地离线修图工作台。免费离线内测版 v1.0-beta 免安装双击即用；PRO 商业版（联机快出/扫码防盗选片/28套海报/光影融合）现已开放 ¥9.9 起。" />
 
   <!-- Structured Data for Search Engines -->
   <script type="application/ld+json">
@@ -805,6 +805,135 @@
       .cmd-box { flex-direction: column; align-items: stretch; }
       section { padding: 44px 0; }
     }
+
+    /* PRO Pricing Grid */
+    .pricing-grid {
+      display: grid;
+      grid-template-columns: repeat(3, minmax(0, 1fr));
+      gap: 20px;
+      margin-top: 28px;
+    }
+    .price-card {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: var(--radius-lg);
+      padding: 28px 24px;
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      gap: 20px;
+      position: relative;
+      transition: transform 0.18s ease, border-color 0.18s ease;
+    }
+    .price-card:hover {
+      transform: translateY(-2px);
+      border-color: var(--border-strong);
+    }
+    .price-card.featured {
+      background: linear-gradient(180deg, rgba(200, 255, 0, 0.08), var(--surface) 42%);
+      border-color: rgba(200, 255, 0, 0.55);
+      box-shadow: 0 18px 46px rgba(200, 255, 0, 0.08);
+    }
+    .price-badge {
+      display: inline-flex;
+      align-items: center;
+      padding: 4px 11px;
+      border-radius: 999px;
+      font-size: 12px;
+      font-weight: 700;
+      background: var(--surface-2);
+      color: var(--text-muted);
+      border: 1px solid var(--border);
+      width: fit-content;
+      margin-bottom: 14px;
+    }
+    .price-card.featured .price-badge {
+      background: var(--accent-soft);
+      color: var(--accent);
+      border-color: rgba(200, 255, 0, 0.45);
+    }
+    .price-name {
+      font-size: 20px;
+      font-weight: 800;
+      color: var(--text);
+      margin-bottom: 6px;
+    }
+    .price-amount {
+      display: flex;
+      align-items: baseline;
+      gap: 4px;
+      margin: 12px 0 8px;
+    }
+    .price-amount .yen { font-size: 20px; font-weight: 800; color: var(--accent); }
+    .price-amount .num { font-size: 40px; font-weight: 900; letter-spacing: -0.02em; color: var(--text); line-height: 1; }
+    .price-amount .unit { font-size: 13px; color: var(--text-muted); margin-left: 4px; }
+    .price-sub {
+      font-size: 13px;
+      color: var(--text-muted);
+      margin-bottom: 16px;
+      min-height: 42px;
+    }
+    .price-list {
+      list-style: none;
+      display: flex;
+      flex-direction: column;
+      gap: 10px;
+      font-size: 13.5px;
+      color: #D4D4D8;
+    }
+    .price-list li {
+      display: flex;
+      gap: 8px;
+      align-items: flex-start;
+    }
+    .price-list li::before {
+      content: "✓";
+      color: var(--accent);
+      font-weight: 900;
+      flex-shrink: 0;
+    }
+    .price-btn {
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      width: 100%;
+      padding: 13px 16px;
+      border-radius: var(--radius-sm);
+      font-size: 14.5px;
+      font-weight: 800;
+      border: 1px solid var(--border-strong);
+      background: var(--surface-2);
+      color: var(--text);
+      transition: all 0.16s ease;
+    }
+    .price-btn:hover {
+      border-color: rgba(200, 255, 0, 0.5);
+      color: var(--accent);
+    }
+    .price-card.featured .price-btn {
+      background: var(--accent);
+      color: var(--accent-ink);
+      border-color: var(--accent);
+    }
+    .price-card.featured .price-btn:hover {
+      filter: brightness(1.06);
+      color: var(--accent-ink);
+    }
+    .pricing-note {
+      margin-top: 18px;
+      text-align: center;
+      font-size: 13px;
+      color: var(--text-muted);
+    }
+    .pricing-note a {
+      color: var(--accent);
+      text-decoration: underline;
+      text-underline-offset: 3px;
+    }
+    @media (max-width: 900px) {
+      .pricing-grid { grid-template-columns: minmax(0, 1fr); }
+      .price-sub { min-height: auto; }
+    }
   </style>
 </head>
 <body>
@@ -822,6 +951,7 @@
         <span class="pill-beta"><span class="pill-dot"></span>Win11 内测版已开放</span>
       </div>
       <nav class="nav">
+        <a href="#pricing">PRO 定价</a>
         <a href="#compare">版本对比</a>
         <a href="#features">核心能力</a>
         <a href="#install">使用说明</a>
@@ -899,15 +1029,15 @@
             </div>
           </article>
 
-          <!-- PRO Preview Card (Coming Soon, No Broken Links) -->
+          <!-- PRO Card (Connected to Afdian Store) -->
           <article class="edition-card">
             <div>
               <div class="edition-top">
-                <span class="edition-badge beta">商业版 · 即将开放</span>
-                <span class="edition-ver">PRO v1.0 筹备中</span>
+                <span class="edition-badge" style="background:var(--accent-soft);color:var(--accent);border-color:rgba(200,255,0,0.45);">商业版 · 早鸟开放</span>
+                <span class="edition-ver">PRO v1.0</span>
               </div>
               <h2 class="edition-title">PRO 正式激活版</h2>
-              <p class="edition-desc">包含全部离线修图能力，并解锁商业级工作流。目前正在做发售前最后整理，敬请期待。</p>
+              <p class="edition-desc">包含全部离线修图能力，并解锁景区联机扫码防盗选片、28 套商业海报、物理场景融合与 AI 创作室。</p>
 
               <div class="edition-specs">
                 <div>
@@ -915,12 +1045,12 @@
                   <div class="spec-val">一机一码激活</div>
                 </div>
                 <div>
-                  <div class="spec-label">形式</div>
-                  <div class="spec-val">Windows 安装包</div>
+                  <div class="spec-label">早鸟起步</div>
+                  <div class="spec-val" style="color:var(--accent);">¥9.9 起</div>
                 </div>
                 <div>
-                  <div class="spec-label">当前状态</div>
-                  <div class="spec-val">即将开放</div>
+                  <div class="spec-label">购买渠道</div>
+                  <div class="spec-val">爱发电直购</div>
                 </div>
               </div>
 
@@ -932,17 +1062,94 @@
             </div>
 
             <div class="edition-actions">
-              <button type="button" class="btn-secondary" onclick="showToast('PRO 商业版即将开放，请先点击左侧免费下载内测版体验！')">
-                即将开放 · 先免费体验内测版
-              </button>
+              <a href="#pricing" class="btn-secondary" style="display:flex;align-items:center;justify-content:center;border-color:rgba(200,255,0,0.48);color:var(--accent);">
+                查看 PRO 三档早鸟定价（¥9.9 / ¥39 / ¥99）
+              </a>
               <div class="soon-strip">
-                当前请先下载免费离线内测版体验；PRO 商业版开放时将在小红书「Lume Desk」同步通知
+                支持微信 / 支付宝一次性付款（不自动续费）· 爱发电主页：<a href="https://ifdian.net/a/lumedesk" target="_blank" rel="noopener" style="color:var(--accent);text-decoration:underline;">ifdian.net/a/lumedesk</a>
               </div>
             </div>
           </article>
         </div>
 
         <p class="hero-note">支持 Windows 10 / 11（64 位）· 免费内测版无需注册或激活码 · macOS 版本排期适配中</p>
+      </div>
+    </section>
+
+    <!-- PRO Pricing Section -->
+    <section id="pricing">
+      <div class="container">
+        <div class="section-head">
+          <div class="section-kicker">PRO Pricing · Early Bird</div>
+          <h2 class="section-title">PRO 商业版 · 早鸟方案</h2>
+          <p class="section-desc">均为爱发电一次性付款（不自动月扣），下单后私信订单号获取专属 <code>LUME-XXXX-XXXX-XXXX</code> 一机一码激活授权。</p>
+        </div>
+
+        <div class="pricing-grid">
+          <article class="price-card">
+            <div>
+              <span class="price-badge">低门槛试水</span>
+              <h3 class="price-name">7天体验卡</h3>
+              <div class="price-amount">
+                <span class="yen">¥</span><span class="num">9.9</span><span class="unit">/ 7 天</span>
+              </div>
+              <p class="price-sub">适合想先完整体验 PRO 全部商业功能与联机闭环的新朋友。</p>
+              <ul class="price-list">
+                <li>7 天 LumeDesk PRO 完整功能解锁</li>
+                <li>含 30 AI 算力点数</li>
+                <li>联机快出 &amp; HTTP 403 扫码防盗选片</li>
+                <li>28 套商业海报 &amp; 物理光影场景融合</li>
+              </ul>
+            </div>
+            <a href="https://ifdian.net/item/354722de041711f29205525400c8052f" target="_blank" rel="noopener" class="price-btn">
+              前往爱发电获取 ¥9.9
+            </a>
+          </article>
+
+          <article class="price-card featured">
+            <div>
+              <span class="price-badge">★ 性价比推荐</span>
+              <h3 class="price-name">个人早鸟版（365天）</h3>
+              <div class="price-amount">
+                <span class="yen">¥</span><span class="num">39</span><span class="unit">/ 365 天</span>
+              </div>
+              <p class="price-sub">适合个人摄影师、自媒体博主与日常修图创作者的年度早鸟价。</p>
+              <ul class="price-list">
+                <li>365 天 LumeDesk PRO 完整功能授权</li>
+                <li>含 150 AI 算力点数</li>
+                <li>含年度版本免费更新与换机解绑支持</li>
+                <li>51+ 滤镜 / .cube LUT / 海报 / 场景融合全解锁</li>
+              </ul>
+            </div>
+            <a href="https://ifdian.net/item/4d3eb91a041711f2a7d552540083324c" target="_blank" rel="noopener" class="price-btn">
+              前往爱发电获取 ¥39
+            </a>
+          </article>
+
+          <article class="price-card">
+            <div>
+              <span class="price-badge">工作室 / 旅拍接单</span>
+              <h3 class="price-name">旅拍工作室全能版（365天）</h3>
+              <div class="price-amount">
+                <span class="yen">¥</span><span class="num">99</span><span class="unit">/ 365 天</span>
+              </div>
+              <p class="price-sub">专为景区/古镇旅拍、活动跟拍与高强度商业修图团队打造。</p>
+              <ul class="price-list">
+                <li>365 天 LumeDesk PRO 全能商业授权</li>
+                <li>含 500 AI 算力点数</li>
+                <li>FTP / 热文件夹 / SD 卡三合一联机快出</li>
+                <li>扫码防白嫖选片交付 + 优先技术支持</li>
+              </ul>
+            </div>
+            <a href="https://ifdian.net/item/57a308ca041711f2aead52540083324c" target="_blank" rel="noopener" class="price-btn">
+              前往爱发电获取 ¥99
+            </a>
+          </article>
+        </div>
+
+        <p class="pricing-note">
+          付款通道由 <a href="https://ifdian.net/a/lumedesk" target="_blank" rel="noopener">爱发电官方主页（ifdian.net/a/lumedesk）</a> 承载，支持微信 / 支付宝付款，无需注册复杂账户。
+        </p>
       </div>
     </section>
 
@@ -961,7 +1168,7 @@
               <tr>
                 <th>功能项</th>
                 <th>免费离线内测版 (v1.0-beta)</th>
-                <th class="col-pro">PRO 商业版 (即将开放)</th>
+                <th class="col-pro">PRO 商业版 (¥9.9 起)</th>
               </tr>
             </thead>
             <tbody>
@@ -1103,11 +1310,11 @@
             </div>
 
             <div class="pro-activate-box">
-              <h4>PRO 商业版（即将开放）说明</h4>
+              <h4>PRO 商业版激活说明</h4>
               <ul>
-                <li><strong>一机一码授权</strong>：后续 PRO 商业版开放后将采用 <code>LUME-XXXX-XXXX-XXXX</code> 激活码机制，解锁联机扫码选片、28 套商业海报与光影融合。</li>
+                <li><strong>一机一码授权</strong>：通过 <a href="#pricing" style="color:var(--accent);text-decoration:underline;">爱发电</a> 选择对应档位（¥9.9 / ¥39 / ¥99）后，在爱发电私信发送订单号获取 <code>LUME-XXXX-XXXX-XXXX</code> 激活码。</li>
                 <li><strong>换机无忧保留</strong>：支持通过本机设备识别码（<code>LDM-...</code>）免费解绑换机，原剩余点数与有效期全部自动保留。</li>
-                <li><strong>开放通知</strong>：当前请先免费体验离线内测版，PRO 商业版开放时将在小红书「Lume Desk」同步通知。</li>
+                <li><strong>先体验再决定</strong>：建议先下载上方 95.35 MB 免费离线内测版体验日常修图流畅度，确认顺手再按需解锁 PRO。</li>
               </ul>
             </div>
           </div>
@@ -1151,7 +1358,7 @@
             <div class="faq-list">
               <details class="faq-item" open>
                 <summary>免费内测版和 PRO 商业版有什么区别？</summary>
-                <p>日常修图、调色、导入 <code>.cube</code> LUT、批量精修与基础拼图，直接下载免费离线内测版 <code>v1.0-beta</code> 即可零门槛使用；PRO 商业版会在后续开放，新增景区联机快出、扫码防盗水印选片放行、28 套自由拖拽商业海报模板与物理光影场景融合。</p>
+                <p>日常修图、调色、导入 <code>.cube</code> LUT、批量精修与基础拼图，直接下载免费离线内测版 <code>v1.0-beta</code> 即可零门槛使用；PRO 商业版（现已开放 ¥9.9 体验 / ¥39 个人 / ¥99 工作室早鸟方案）在此基础上新增景区联机快出、扫码防盗水印选片放行、28 套自由拖拽商业海报模板与物理光影场景融合。</p>
               </details>
               <details class="faq-item">
                 <summary>需要联网或上传照片到云端吗？</summary>
@@ -1186,11 +1393,11 @@
             </div>
 
             <div class="changelog-card">
-              <span class="changelog-tag beta">COMING SOON · PRO</span>
-              <h3>PRO 商业版（即将开放）</h3>
-              <div class="changelog-date">筹备中 · 开放时将在小红书「Lume Desk」通知</div>
+              <span class="changelog-tag beta" style="background:var(--accent-soft);color:var(--accent);border-color:rgba(200,255,0,0.45);">NOW OPEN · PRO</span>
+              <h3>PRO 商业版（现已开放早鸟）</h3>
+              <div class="changelog-date">支持爱发电直购 · ¥9.9 体验 / ¥39 个人 / ¥99 工作室</div>
               <ul class="changelog-list">
-                <li>景区联机快出与扫码防盗水印选片放行工作流。</li>
+                <li>景区联机快出与 HTTP 403 扫码防盗水印选片放行工作流。</li>
                 <li>28 套可自由拖拽编辑的商业海报模板。</li>
                 <li>物理光影场景融合与一机一码授权管理。</li>
                 <li>支持 LDM-... 设备识别码免费解绑换机，保留点数与有效期。</li>

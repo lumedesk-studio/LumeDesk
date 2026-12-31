@@ -934,6 +934,118 @@
       .pricing-grid { grid-template-columns: minmax(0, 1fr); }
       .price-sub { min-height: auto; }
     }
+    /* macOS Beta Card */
+    .mac-card {
+      margin-top: 20px;
+      background: linear-gradient(160deg, rgba(28, 30, 38, 0.94), rgba(18, 19, 24, 0.98));
+      border: 1px solid rgba(200, 255, 0, 0.24);
+      border-radius: 20px;
+      padding: 24px 26px;
+      text-align: left;
+    }
+    .mac-header {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 12px;
+      flex-wrap: wrap;
+      margin-bottom: 14px;
+    }
+    .mac-title-row {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      flex-wrap: wrap;
+    }
+    .mac-title {
+      margin: 0;
+      font-size: 20px;
+      font-weight: 800;
+      color: #fff;
+    }
+    .mac-grid {
+      display: grid;
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+      gap: 14px;
+    }
+    .mac-item {
+      background: rgba(12, 13, 17, 0.65);
+      border: 1px solid rgba(255, 255, 255, 0.08);
+      border-radius: 14px;
+      padding: 14px 16px;
+      display: flex;
+      flex-direction: column;
+      gap: 10px;
+    }
+    .mac-item-head {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 8px;
+    }
+    .mac-chip {
+      font-size: 14px;
+      font-weight: 700;
+      color: #f4f4f5;
+    }
+    .mac-size {
+      font-size: 12px;
+      font-family: ui-monospace, SFMono-Regular, Menlo, monospace;
+      color: var(--accent);
+      background: var(--accent-soft);
+      padding: 2px 8px;
+      border-radius: 999px;
+      border: 1px solid rgba(200, 255, 0, 0.3);
+      white-space: nowrap;
+    }
+    .mac-item-sub {
+      margin: 0;
+      font-size: 12.5px;
+      color: #a1a1aa;
+    }
+    .mac-btn {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 8px;
+      width: 100%;
+      padding: 11px 14px;
+      border-radius: 12px;
+      font-size: 14px;
+      font-weight: 700;
+      text-decoration: none;
+      background: rgba(200, 255, 0, 0.14);
+      color: var(--accent);
+      border: 1px solid rgba(200, 255, 0, 0.45);
+      transition: background 0.15s ease, transform 0.15s ease;
+    }
+    .mac-btn:hover {
+      background: var(--accent);
+      color: #09090b;
+      transform: translateY(-1px);
+    }
+    .mac-hint {
+      margin: 14px 0 0;
+      font-size: 12.5px;
+      line-height: 1.65;
+      color: #b4b4be;
+      background: rgba(255, 255, 255, 0.03);
+      border: 1px solid rgba(255, 255, 255, 0.07);
+      border-radius: 12px;
+      padding: 10px 14px;
+    }
+    .mac-hint code {
+      font-size: 12px;
+      color: #e4e4e7;
+      background: rgba(255, 255, 255, 0.08);
+      padding: 1px 6px;
+      border-radius: 6px;
+      word-break: break-all;
+    }
+    @media (max-width: 760px) {
+      .mac-grid { grid-template-columns: minmax(0, 1fr); }
+      .mac-card { padding: 18px 16px; }
+    }
   </style>
 </head>
 <body>
@@ -1075,7 +1187,60 @@
           </article>
         </div>
 
-        <p class="hero-note">支持 Windows 10 / 11（64 位）· 免费内测版无需注册或激活码 · macOS 版本排期适配中</p>
+        <!-- macOS Public Beta Download Section -->
+        <div class="mac-card" id="macos">
+          <div class="mac-header">
+            <div class="mac-title-row">
+              <span class="edition-badge pro">macOS 公测版 · 免费开放</span>
+              <h2 class="mac-title">macOS 双架构内测包</h2>
+            </div>
+            <span class="edition-ver">v1.0-beta · DMG 安装镜像</span>
+          </div>
+
+          <div class="mac-grid">
+            <div class="mac-item">
+              <div class="mac-item-head">
+                <span class="mac-chip">Apple Silicon M 系列芯片</span>
+                <span class="mac-size">140.5 MB</span>
+              </div>
+              <p class="mac-item-sub">适用于 M1 / M2 / M3 / M4 芯片 Mac（arm64 原生架构，拖拽进 Applications 即可）。</p>
+              <a id="btnMacArm64" class="mac-btn" href="https://github.com/lumedesk-studio/LumeDesk/releases/download/v1.0-beta/LumeDesk-Beta-1.0.0-mac-arm64.dmg" rel="noopener">
+                下载 Apple Silicon 版 (.dmg)
+              </a>
+              <div class="hash-mini">
+                <div class="hash-mini-text">
+                  <span class="hash-mini-label">SHA-256 校验码</span>
+                  <code class="hash-code">8AE4169957ACA117070D70EDDDD20574820333BF5F846F010A454B2227815DE8</code>
+                </div>
+                <button type="button" class="btn-copy" onclick="copyText('8AE4169957ACA117070D70EDDDD20574820333BF5F846F010A454B2227815DE8', '已复制 Mac arm64 SHA-256')">复制</button>
+              </div>
+            </div>
+
+            <div class="mac-item">
+              <div class="mac-item-head">
+                <span class="mac-chip">Intel 老款 Mac</span>
+                <span class="mac-size">144.9 MB</span>
+              </div>
+              <p class="mac-item-sub">适用于 Intel x86_64 处理器 Mac（已内置低配预览降采样与内存回收防线）。</p>
+              <a id="btnMacX64" class="mac-btn" href="https://github.com/lumedesk-studio/LumeDesk/releases/download/v1.0-beta/LumeDesk-Beta-1.0.0-mac-x64.dmg" rel="noopener">
+                下载 Intel 芯片版 (.dmg)
+              </a>
+              <div class="hash-mini">
+                <div class="hash-mini-text">
+                  <span class="hash-mini-label">SHA-256 校验码</span>
+                  <code class="hash-code">FC78B07A0CAD2F7E57DE3EB41335F7416BA364F9FF00392ACFCD0486A80E2189</code>
+                </div>
+                <button type="button" class="btn-copy" onclick="copyText('FC78B07A0CAD2F7E57DE3EB41335F7416BA364F9FF00392ACFCD0486A80E2189', '已复制 Mac x64 SHA-256')">复制</button>
+              </div>
+            </div>
+          </div>
+
+          <p class="mac-hint">
+            <strong>macOS 15 首次打开放行提示：</strong>因独立开发者公测包暂未购买苹果签名证书，首次打开若提示「无法验证开发者」，请前往 <strong>系统设置 → 隐私与安全性 → 仍要打开</strong> 即可正常启动（或终端执行 <code>xattr -cr "/Applications/LumeDesk.app"</code>）。与 Windows 版一样免激活码使用，输入 <code>LUME-</code> 激活码可原地升级 PRO。
+          </p>
+        </div>
+
+        <p class="hero-note">支持 Windows 10 / 11（64 位）与 macOS（Apple Silicon M 系列 / Intel 芯片）· 免费内测版无需注册或激活码</p>
       </div>
     </section>
 
@@ -1415,7 +1580,7 @@
   <footer>
     <div class="container footer-inner">
       <div>© 2026 LumeDesk · 光感工作台（独立开发桌面端修图软件）</div>
-      <div>Windows 10 / 11 (64-bit) · 免费内测版 v1.0-beta</div>
+      <div>Windows 10 / 11 (64-bit) &amp; macOS (arm64 / x64) · 免费内测版 v1.0-beta</div>
     </div>
   </footer>
 
@@ -1426,6 +1591,8 @@
     const RELEASE_CONFIG = {
       betaUrl: "https://github.com/lumedesk-studio/LumeDesk/releases/download/v1.0-beta/LumeDesk-Beta-Win64-Portable.exe",
       baiduUrl: "https://pan.baidu.com/s/1DAv_ebzMkF-bwuC62Q3JQQ?pwd=guft",
+      macArm64Url: "https://github.com/lumedesk-studio/LumeDesk/releases/download/v1.0-beta/LumeDesk-Beta-1.0.0-mac-arm64.dmg",
+      macX64Url: "https://github.com/lumedesk-studio/LumeDesk/releases/download/v1.0-beta/LumeDesk-Beta-1.0.0-mac-x64.dmg",
       releasePageUrl: "https://github.com/lumedesk-studio/LumeDesk/releases"
     };
 
@@ -1460,6 +1627,8 @@
 
     document.getElementById("btnBetaDownload").href = RELEASE_CONFIG.betaUrl;
     document.getElementById("btnBaiduDownload").href = RELEASE_CONFIG.baiduUrl;
+    document.getElementById("btnMacArm64").href = RELEASE_CONFIG.macArm64Url;
+    document.getElementById("btnMacX64").href = RELEASE_CONFIG.macX64Url;
   </script>
 </body>
 </html>
